@@ -9,6 +9,20 @@
 **Original Research:** Naoki Yokoyama, Sehoon Ha, Dhruv Batra, Jiuguang Wang, Bernadette Bucher
 
 ---
+## 👨‍💻 Project Team
+
+This project was developed collaboratively by:
+
+| Team Member | Name | Roll Number |
+|---|---|---|
+| Member 1 | HASSAAN AHMAD | F23BARIN1E02144 |
+| Member 2 | NOOR MUHAMMAD| [F23BARIN1E02121 |
+
+**Project Type:** Final Year / Academic Project
+
+**Department:** [Department Name]
+
+**University:** The Islamia University of Bahawalpur
 
 ## ✨ Overview
 
