@@ -1,2 +1,2 @@
 # VLFM-Autonomous-Robot
-ision-Language Frontier Mapping (VLFM) – Autonomous Robot Navigation Project
+Vision-Language Frontier Mapping (VLFM) – Autonomous Robot Navigation Project
